@@ -1,0 +1,88 @@
+{
+  "$schema": "https://raw.githubusercontent.com/LGUG2Z/komorebi/v0.1.34/schema.json",
+  "app_specific_configuration_path": "$Env:USERPROFILE/applications.json",
+  "animation": {
+    "style": "EaseOutCubic",
+    "duration": 250,
+    "fps": 60,
+    "enabled": true
+  },
+  "border": true,
+  "border_colours": {
+    "monocle": "#8B0000",
+    "single": "#8B0000",
+    "unfocused": "#3C3C3C",
+    "stack": "#8B0000"
+  },
+  "border_implementation": "Komorebi",
+  "border_offset": -1,
+  "border_style": "Rounded",
+  "border_width": 6,
+  "cross_monitor_move_behaviour": "Insert",
+  "default_container_padding": 8,
+  "default_workspace_padding": 8,
+  "float_override": false,
+  "global_work_area_offset": {
+    "top": 0,
+    "right": 0,
+    "bottom": 0,
+    "left": 0
+  },
+  "mouse_follows_focus": false,
+  "stackbar": {
+    "tabs": {
+      "width": 300,
+      "font_size": 0,
+      "font_family": "Segoe UI",
+      "focused_text": "#ffffff",
+      "background": "#ffffff",
+      "unfocused_text": "#ffffff"
+    },
+    "height": 30,
+    "mode": "OnStack",
+    "label": "Process"
+  },
+  "transparency": true,
+  "transparency_alpha": 240,
+  "unmanaged_window_operation_behaviour": "Op",
+  "window_container_behaviour": "Create",
+  "window_hiding_behaviour": "Cloak",
+  "monitors": [
+    {
+      "workspaces": [
+        {
+          "name": "I",
+          "layout": "BSP"
+        }
+      ]
+    },
+    {
+      "workspaces": [
+        {
+          "name": "1",
+          "layout": "RightMainVerticalStack"
+        }
+      ]
+    },
+    {
+      "workspaces": [
+        {
+          "name": "1",
+          "layout": "BSP"
+        }
+      ]
+    }
+  ],
+  "ignore_rules": [
+    {
+      "kind": "Exe",
+      "matching_strategy": "Legacy",
+      "id": "vmware.exe"
+    },
+    {
+      "kind": "Exe",
+      "matching_strategy": "Legacy",
+      "id": "Moonlight.exe"
+    }
+  ]
+}

@@ -1,0 +1,444 @@
+{
+  "monitors": {
+    "elements": [
+      {
+        "id": 65728,
+        "name": "",
+        "device": "UNKNOWN",
+        "device_id": "UNKNOWN",
+        "serial_number_id": null,
+        "size": {
+          "left": 0,
+          "top": 0,
+          "right": 2560,
+          "bottom": 1600
+        },
+        "work_area_size": {
+          "left": 0,
+          "top": 0,
+          "right": 2560,
+          "bottom": 1600
+        },
+        "work_area_offset": null,
+        "window_based_work_area_offset": null,
+        "window_based_work_area_offset_limit": 1,
+        "workspaces": {
+          "elements": [
+            {
+              "name": null,
+              "containers": {
+                "elements": [],
+                "focused": 0
+              },
+              "monocle_container": null,
+              "maximized_window": null,
+              "floating_windows": {
+                "elements": [],
+                "focused": 0
+              },
+              "layout": {
+                "Default": "BSP"
+              },
+              "layout_options": null,
+              "layout_rules": [],
+              "layout_flip": null,
+              "workspace_padding": 1,
+              "container_padding": 1,
+              "latest_layout": [
+                {
+                  "left": 2,
+                  "top": 2,
+                  "right": 2556,
+                  "bottom": 1596
+                }
+              ],
+              "resize_dimensions": [],
+              "tile": true,
+              "work_area_offset": null,
+              "apply_window_based_work_area_offset": true,
+              "window_container_behaviour": null,
+              "window_container_behaviour_rules": null,
+              "float_override": null,
+              "layer": "Tiling",
+              "floating_layer_behaviour": null,
+              "wallpaper": null
+            }
+          ],
+          "focused": 0
+        },
+        "last_focused_workspace": 0,
+        "workspace_names": {},
+        "container_padding": null,
+        "workspace_padding": null,
+        "wallpaper": null,
+        "floating_layer_behaviour": null
+      },
+      {
+        "id": 328417,
+        "name": "DISPLAY2",
+        "device": "SAM71A4",
+        "device_id": "SAM71A4-5&45e4b7e&0&UID4354",
+        "serial_number_id": "HCHT400089",
+        "size": {
+          "left": 3840,
+          "top": 0,
+          "right": 3840,
+          "bottom": 2160
+        },
+        "work_area_size": {
+          "left": 3840,
+          "top": 0,
+          "right": 3840,
+          "bottom": 2160
+        },
+        "work_area_offset": null,
+        "window_based_work_area_offset": null,
+        "window_based_work_area_offset_limit": 1,
+        "workspaces": {
+          "elements": [
+            {
+              "name": "I",
+              "containers": {
+                "elements": [
+                  {
+                    "id": "y7_iPoWLwlTg7yeToBLUt",
+                    "locked": false,
+                    "windows": {
+                      "elements": [
+                        {
+                          "hwnd": 1443150,
+                          "title": "Army Desktop",
+                          "exe": "msrdc.exe",
+                          "class": "TscShellContainerClass",
+                          "rect": {
+                            "left": 3842,
+                            "top": 2,
+                            "right": 3836,
+                            "bottom": 2156
+                          }
+                        }
+                      ],
+                      "focused": 0
+                    }
+                  }
+                ],
+                "focused": 0
+              },
+              "monocle_container": null,
+              "maximized_window": null,
+              "floating_windows": {
+                "elements": [],
+                "focused": 0
+              },
+              "layout": {
+                "Default": "BSP"
+              },
+              "layout_options": null,
+              "layout_rules": [],
+              "layout_flip": null,
+              "workspace_padding": null,
+              "container_padding": null,
+              "latest_layout": [
+                {
+                  "left": 3842,
+                  "top": 2,
+                  "right": 3836,
+                  "bottom": 2156
+                }
+              ],
+              "resize_dimensions": [
+                null
+              ],
+              "tile": true,
+              "work_area_offset": null,
+              "apply_window_based_work_area_offset": true,
+              "window_container_behaviour": null,
+              "window_container_behaviour_rules": null,
+              "float_override": null,
+              "layer": "Tiling",
+              "floating_layer_behaviour": null,
+              "wallpaper": null
+            }
+          ],
+          "focused": 0
+        },
+        "last_focused_workspace": 0,
+        "workspace_names": {},
+        "container_padding": null,
+        "workspace_padding": null,
+        "wallpaper": null,
+        "floating_layer_behaviour": null
+      },
+      {
+        "id": 1006045629,
+        "name": "DISPLAY1",
+        "device": "SAM71A4",
+        "device_id": "SAM71A4-5&45e4b7e&0&UID4352",
+        "serial_number_id": "HCJT601018",
+        "size": {
+          "left": -3840,
+          "top": 0,
+          "right": 3840,
+          "bottom": 2160
+        },
+        "work_area_size": {
+          "left": -3840,
+          "top": 0,
+          "right": 3840,
+          "bottom": 2160
+        },
+        "work_area_offset": null,
+        "window_based_work_area_offset": null,
+        "window_based_work_area_offset_limit": 1,
+        "workspaces": {
+          "elements": [
+            {
+              "name": "1",
+              "containers": {
+                "elements": [
+                  {
+                    "id": "uY7nxRTUaC93-fYDEFOQx",
+                    "locked": false,
+                    "windows": {
+                      "elements": [
+                        {
+                          "hwnd": 133118,
+                          "title": "* Chris Freeman (DM) - CCoE-CVTN - 85 new items - Slack",
+                          "exe": "Slack.exe",
+                          "class": "Chrome_WidgetWin_1",
+                          "rect": {
+                            "left": -1919,
+                            "top": 2,
+                            "right": 1917,
+                            "bottom": 2156
+                          }
+                        }
+                      ],
+                      "focused": 0
+                    }
+                  },
+                  {
+                    "id": "bkAtw4jCsSRQYENejC3Xo",
+                    "locked": false,
+                    "windows": {
+                      "elements": [
+                        {
+                          "hwnd": 10814312,
+                          "title": "2026-04-20 - Work - Obsidian 1.12.7",
+                          "exe": "Obsidian.exe",
+                          "class": "Chrome_WidgetWin_1",
+                          "rect": {
+                            "left": -3838,
+                            "top": 2,
+                            "right": 1917,
+                            "bottom": 2156
+                          }
+                        }
+                      ],
+                      "focused": 0
+                    }
+                  }
+                ],
+                "focused": 0
+              },
+              "monocle_container": null,
+              "maximized_window": null,
+              "floating_windows": {
+                "elements": [],
+                "focused": 0
+              },
+              "layout": {
+                "Default": "RightMainVerticalStack"
+              },
+              "layout_options": null,
+              "layout_rules": [],
+              "layout_flip": null,
+              "workspace_padding": null,
+              "container_padding": null,
+              "latest_layout": [
+                {
+                  "left": -1919,
+                  "top": 2,
+                  "right": 1917,
+                  "bottom": 2156
+                },
+                {
+                  "left": -3838,
+                  "top": 2,
+                  "right": 1917,
+                  "bottom": 2156
+                }
+              ],
+              "resize_dimensions": [
+                null,
+                null
+              ],
+              "tile": true,
+              "work_area_offset": null,
+              "apply_window_based_work_area_offset": true,
+              "window_container_behaviour": null,
+              "window_container_behaviour_rules": null,
+              "float_override": null,
+              "layer": "Tiling",
+              "floating_layer_behaviour": null,
+              "wallpaper": null
+            }
+          ],
+          "focused": 0
+        },
+        "last_focused_workspace": 0,
+        "workspace_names": {},
+        "container_padding": null,
+        "workspace_padding": null,
+        "wallpaper": null,
+        "floating_layer_behaviour": null
+      },
+      {
+        "id": 287836999,
+        "name": "DISPLAY3",
+        "device": "SAM71A4",
+        "device_id": "SAM71A4-5&45e4b7e&0&UID4356",
+        "serial_number_id": "HCJT600973",
+        "size": {
+          "left": 0,
+          "top": 0,
+          "right": 3840,
+          "bottom": 2160
+        },
+        "work_area_size": {
+          "left": 0,
+          "top": 36,
+          "right": 3840,
+          "bottom": 2124
+        },
+        "work_area_offset": null,
+        "window_based_work_area_offset": null,
+        "window_based_work_area_offset_limit": 1,
+        "workspaces": {
+          "elements": [
+            {
+              "name": "1",
+              "containers": {
+                "elements": [
+                  {
+                    "id": "CdVE-qRrMiQjRuYL6B2Mx",
+                    "locked": false,
+                    "windows": {
+                      "elements": [
+                        {
+                          "hwnd": 461300,
+                          "title": "Vault - Vivaldi",
+                          "exe": "vivaldi.exe",
+                          "class": "Chrome_WidgetWin_1",
+                          "rect": {
+                            "left": 2,
+                            "top": 38,
+                            "right": 1917,
+                            "bottom": 2120
+                          }
+                        }
+                      ],
+                      "focused": 0
+                    }
+                  },
+                  {
+                    "id": "3BAESOroILorG5jPUFuSm",
+                    "locked": false,
+                    "windows": {
+                      "elements": [
+                        {
+                          "hwnd": 1640498,
+                          "title": "⠐ Debug Komorebi window manager integration",
+                          "exe": "WindowsTerminal.exe",
+                          "class": "CASCADIA_HOSTING_WINDOW_CLASS",
+                          "rect": {
+                            "left": 1921,
+                            "top": 38,
+                            "right": 1917,
+                            "bottom": 2120
+                          }
+                        }
+                      ],
+                      "focused": 0
+                    }
+                  }
+                ],
+                "focused": 1
+              },
+              "monocle_container": null,
+              "maximized_window": null,
+              "floating_windows": {
+                "elements": [],
+                "focused": 0
+              },
+              "layout": {
+                "Default": "BSP"
+              },
+              "layout_options": null,
+              "layout_rules": [],
+              "layout_flip": null,
+              "workspace_padding": null,
+              "container_padding": null,
+              "latest_layout": [
+                {
+                  "left": 2,
+                  "top": 38,
+                  "right": 1917,
+                  "bottom": 2120
+                },
+                {
+                  "left": 1921,
+                  "top": 38,
+                  "right": 1917,
+                  "bottom": 2120
+                }
+              ],
+              "resize_dimensions": [
+                null,
+                null
+              ],
+              "tile": true,
+              "work_area_offset": null,
+              "apply_window_based_work_area_offset": true,
+              "window_container_behaviour": null,
+              "window_container_behaviour_rules": null,
+              "float_override": null,
+              "layer": "Tiling",
+              "floating_layer_behaviour": null,
+              "wallpaper": null
+            }
+          ],
+          "focused": 0
+        },
+        "last_focused_workspace": 0,
+        "workspace_names": {},
+        "container_padding": null,
+        "workspace_padding": null,
+        "wallpaper": null,
+        "floating_layer_behaviour": null
+      }
+    ],
+    "focused": 3
+  },
+  "monitor_usr_idx_map": {
+    "1": 1,
+    "2": 2,
+    "3": 3,
+    "0": 0
+  },
+  "is_paused": false,
+  "resize_delta": 50,
+  "new_window_behaviour": "Create",
+  "float_override": false,
+  "cross_monitor_move_behaviour": "Insert",
+  "unmanaged_window_operation_behaviour": "Op",
+  "work_area_offset": {
+    "left": 0,
+    "top": 0,
+    "right": 0,
+    "bottom": 0
+  },
+  "focus_follows_mouse": null,
+  "mouse_follows_focus": true,
+  "has_pending_raise_op": false
+}
